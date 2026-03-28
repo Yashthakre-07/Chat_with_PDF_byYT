@@ -1,0 +1,5 @@
+flask
+pypdf
+faiss-cpu
+numpy
+langchain-google-genai
